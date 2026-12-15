@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="wdth=device-width">
+    <title> My doctors appoinment</title>
+</head>
+
+<BODY>
+    <h1>🏥 Doctors appoinment</h1>
+    <P> Fill in the form to book your appoinment</P>
+    <Hr>
+    <form>
+        <fieldset>
+            <legend>Personal details</legend>
+
+            <label>your name</label>
+            <input type="text" id="name" placeholder="Enter your full name"><br><br>
+
+
+            <label>Patient Id</label>
+            <input type="text" id="name" placeholder="Your secret id"><br><br>
+
+            <label>Date of birth</label><br>
+            <input type="date" id="dob"><br>
+
+
+        </fieldset>
+    </form>
+
+</BODY>
+
+<br>
+
+<fieldset>
+    <legend>Your visit</legend>
+    <label>Choose your doctor</label><br>
+    <select id="doctor">
+        <option value="">-- Selct a doctor--</option>
+        <option value="Dr-Ray">Dr.Ray-general</option>
+        <option value="Dr-lee">Dr.lee-Teeth</option>
+        <option value="Dr.sam">Dr.sam-Eyes</option>
+    </select><br><br>
+</fieldset>
+
+<label>Why are you visiting?</label><br>
+<input type="radio" name="reason" value="fever"> fever<br>
+<input type="radio" name="reason" value="cold"> cold<br>
+<input type="radio" name="reason" value="check up"> check up<br>
+<input type="radio" name="reason" value="tooth"> tooth pain<br>
+
+<label> any notes for doctor?</label><br>
+<textarea id="notes" rows="3" cols="35" placeholder="e.g. i had a sore throat for 2 days."> </textarea><br>
+
+</fieldset>
+<br>
+<fieldset>
+    <legend>Preffered visit day</legend>
+
+<input type="checkbox" value="mon"> mon<br>
+<input type="checkbox" value="wed"> wed<br>
+<input type="checkbox" value="fri"> fri<br>
+
+</fieldset>
+
+<br>
+<input type="submit" value="Book my appoinment">
+</form>
+<body>
+</html>
